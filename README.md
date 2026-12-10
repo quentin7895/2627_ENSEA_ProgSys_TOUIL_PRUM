@@ -14,3 +14,9 @@ q3
 q4
 
 <img width="488" height="203" alt="image" src="https://github.com/user-attachments/assets/42bf38ca-7fc5-43d2-a599-e89fc4f20be6" />
+
+
+q5  
+
+
+<img width="488" height="225" alt="image" src="https://github.com/user-attachments/assets/9289b799-edbe-453f-a1dc-70db760c9c6e" />
