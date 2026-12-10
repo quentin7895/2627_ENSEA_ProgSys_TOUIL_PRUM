@@ -1,2 +1,8 @@
 # TP_Programation_Systemes_TOUIL-PRUM
+
+q1
 <img width="494" height="79" alt="image" src="https://github.com/user-attachments/assets/ce6d42b8-adc3-4a35-a329-eb6d37e70d0b" />
+
+q2
+
+<img width="608" height="173" alt="image" src="https://github.com/user-attachments/assets/3453a6fd-4e01-41d6-aae7-8f9941693e4e" />
