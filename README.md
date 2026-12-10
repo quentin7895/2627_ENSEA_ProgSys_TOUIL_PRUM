@@ -20,3 +20,8 @@ q5
 
 
 <img width="488" height="225" alt="image" src="https://github.com/user-attachments/assets/9289b799-edbe-453f-a1dc-70db760c9c6e" />
+
+
+q6 
+
+<img width="619" height="341" alt="image" src="https://github.com/user-attachments/assets/8790c7f1-04f9-40bf-b5fe-249b74d418ad" />
