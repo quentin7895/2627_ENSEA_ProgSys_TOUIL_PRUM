@@ -120,7 +120,17 @@ Relier la sortie d'une commande à l'entrée d'une autre, par exemple `ls | wc -
 Le shell attend les deux processus, et c'est le code de retour de la **dernière** commande qui est affiché dans le prompt, comme dans bash.
 
 
-q9
+## Q.9 Exécution en arrière-plan `&`
 
+### Objectif
+ 
+Avec `&` en fin de ligne, la commande est lancée en arrière-plan et le prompt revient immédiatement. Le shell signale ensuite la fin du processus.
 
 <img width="711" height="243" alt="image" src="https://github.com/user-attachments/assets/09dd7824-e629-423a-b60a-9482f565416d" />
+
+### Explication
+
+Lorsqu'une ligne se termine par `&`, le shell lance la commande avec `fork` et `exec` comme d'habitude, mais n'attend pas la fin du fils : il réaffiche immédiatement le prompt. L'utilisateur peut donc continuer à taper des commandes pendant que le programme tourne en arrière-plan.
+Comme le shell ne se bloque plus sur ces processus, il doit garder une trace de ceux qui sont en cours. C'est le rôle du tableau `jobs` : chaque case contient le numéro du job, son PID, une copie de la ligne de commande et l'heure de lancement. La commande est copiée avant le découpage par `strtok_r`, car celui-ci modifie la chaîne d'origine.
+Avant chaque affichage du prompt, la fonction `check_background_jobs` vérifie si des processus en arrière-plan se sont terminés. Elle utilise `waitpid` avec l'option `WNOHANG`, qui ne bloque pas : s'il n'y a aucun fils terminé, elle renvoie 0 et le shell continue normalement. Pour chaque processus terminé, le shell affiche un message `[1]+ Ended: ...`, libère la case du tableau et met à jour le code de retour et la durée affichés dans le prompt. Tant que des processus tournent encore, le prompt indique leur nombre, par exemple `enseash [1&] %`.
+L'arrière-plan oblige enfin à corriger l'attente des commandes au premier plan. La fonction `wait` rend la main dès que **n'importe quel** fils se termine : si un `sleep 10 &` finit pendant l'exécution de `ls`, `wait` peut récupérer `sleep` au lieu de `ls`, ce qui fausse le code de retour et le temps affichés, et laisse `ls` à l'état de zombie. On utilise donc `wait4`, qui attend un PID précis. `wait4` remplit aussi une structure `rusage` contenant le temps CPU consommé par le fils.
