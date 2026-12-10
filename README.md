@@ -1,4 +1,4 @@
-<img width="604" height="228" alt="image" src="https://github.com/user-attachments/assets/c68eade5-f954-4ec6-bd3e-121867b60003" /># TP_Programation_Systemes_TOUIL-PRUM
+
 
 ## Q.1
 
@@ -27,4 +27,4 @@
 
 q7 
 
-<img width="604" height="228" alt="image" src="https://github.com/user-attachments/assets/c4b8ffcc-4cb3-4138-bb79-4cefddc61c54" />
+<img width="604" height="228" alt="image" src="https://github.com/user-attachments/assets/5730a9ec-d0bc-4ce3-b09d-bb9a995dfeb3" />
