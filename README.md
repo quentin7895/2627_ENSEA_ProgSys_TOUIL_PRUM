@@ -30,3 +30,10 @@
 q7 
 
 <img width="604" height="228" alt="image" src="https://github.com/user-attachments/assets/5730a9ec-d0bc-4ce3-b09d-bb9a995dfeb3" />
+
+
+
+q8
+
+
+<img width="612" height="382" alt="image" src="https://github.com/user-attachments/assets/0ea3963c-f848-4480-9d51-c42eb1a16936" />
