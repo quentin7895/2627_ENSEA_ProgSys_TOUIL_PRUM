@@ -6,6 +6,9 @@
 
 ## Q.2
 
+<img width="614" height="179" alt="image" src="https://github.com/user-attachments/assets/6817eaca-dbb2-454d-8569-5c9b5f86bc82" />
+
+
 ## Q.3
 
 <img width="601" height="140" alt="image" src="https://github.com/user-attachments/assets/430b3fe0-eaae-4f4f-adac-4736e650f95f" />
