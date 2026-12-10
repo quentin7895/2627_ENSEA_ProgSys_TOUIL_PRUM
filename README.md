@@ -16,7 +16,7 @@
 
 ## Q.4
 
-<img width="488" height="203" alt="image" src="https://github.com/user-attachments/assets/42bf38ca-7fc5-43d2-a599-e89fc4f20be6" />
+<img width="606" height="148" alt="image" src="https://github.com/user-attachments/assets/d71cced6-ce76-44bd-9ae7-7c7f1fce4713" />
 
 ## Q.5
 
