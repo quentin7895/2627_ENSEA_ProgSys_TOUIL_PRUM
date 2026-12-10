@@ -118,3 +118,9 @@ Relier la sortie d'une commande à l'entrée d'une autre, par exemple `ls | wc -
 - le second redirige son entrée standard vers l'extrémité de lecture.
  
 Le shell attend les deux processus, et c'est le code de retour de la **dernière** commande qui est affiché dans le prompt, comme dans bash.
+
+
+q9
+
+
+<img width="711" height="243" alt="image" src="https://github.com/user-attachments/assets/09dd7824-e629-423a-b60a-9482f565416d" />
